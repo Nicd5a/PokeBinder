@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, TrendingUp } from 'lucide-react';
+import { ArrowRight, GraduationCap, TrendingUp } from 'lucide-react';
 import type { ReactNode } from 'react';
 
 function PokeBall({ className }: { className?: string }) {
@@ -90,6 +90,13 @@ export function Home() {
             iconBg="bg-money"
             title="DCA Calculator"
             description="Project a dollar-cost-averaging plan in euros and see invested vs. portfolio value."
+          />
+          <ToolCard
+            to="/pau"
+            icon={<GraduationCap className="h-7 w-7 text-cream" strokeWidth={2.25} />}
+            iconBg="bg-academy"
+            title="PAU Calculator"
+            description="Calculate your Spanish university entrance grades — access and admission."
           />
         </div>
       </main>

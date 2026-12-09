@@ -17,6 +17,11 @@ export default {
           dark: '#059669',
           light: '#D1FAE5',
         },
+        academy: {
+          DEFAULT: '#0EA5E9',
+          dark: '#0284C7',
+          light: '#E0F2FE',
+        },
         muted: '#8A7A52',
         line: '#EFE3C4',
       },

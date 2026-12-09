@@ -8,6 +8,9 @@ const PokeBinder = lazy(() =>
 const Dca = lazy(() =>
   import('./pages/Dca').then((m) => ({ default: m.Dca })),
 );
+const Pau = lazy(() =>
+  import('./pages/Pau').then((m) => ({ default: m.Pau })),
+);
 
 function FullPageLoader() {
   return (
@@ -25,6 +28,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/pokebinder" element={<PokeBinder />} />
           <Route path="/dca" element={<Dca />} />
+          <Route path="/pau" element={<Pau />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Suspense>
