@@ -12,6 +12,11 @@ export default {
           dark: '#F2B705',
           light: '#FFE066',
         },
+        money: {
+          DEFAULT: '#10B981',
+          dark: '#059669',
+          light: '#D1FAE5',
+        },
         muted: '#8A7A52',
         line: '#EFE3C4',
       },

@@ -31,3 +31,24 @@ export function numericCompare(a: string, b: string): number {
   if (!Number.isNaN(na) && !Number.isNaN(nb)) return na - nb;
   return a.localeCompare(b);
 }
+
+export function formatEuro(value: number): string {
+  return new Intl.NumberFormat('en-IE', {
+    style: 'currency',
+    currency: 'EUR',
+    maximumFractionDigits: 0,
+  }).format(value);
+}
+
+export function formatEuroCompact(value: number): string {
+  return new Intl.NumberFormat('en-IE', {
+    style: 'currency',
+    currency: 'EUR',
+    notation: 'compact',
+    maximumFractionDigits: 1,
+  }).format(value);
+}
+
+export function formatPercent(value: number): string {
+  return `${value.toLocaleString('en-IE', { maximumFractionDigits: 1 })}%`;
+}
