@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Film, GraduationCap, TrendingUp } from 'lucide-react';
+import { ArrowRight, GraduationCap, TrendingUp } from 'lucide-react';
 import type { ReactNode } from 'react';
 
 function PokeBall({ className }: { className?: string }) {
@@ -97,13 +97,6 @@ export function Home() {
             iconBg="bg-academy"
             title="PAU Calculator"
             description="Calculate your Spanish university entrance grades — access and admission."
-          />
-          <ToolCard
-            to="/video-compress"
-            icon={<Film className="h-7 w-7 text-cream" strokeWidth={2.25} />}
-            iconBg="bg-grape"
-            title="Video Compressor"
-            description="Shrink a video to a target file size in your browser — perfect for Discord."
           />
         </div>
       </main>
