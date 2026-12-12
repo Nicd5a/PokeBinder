@@ -11,6 +11,9 @@ const Dca = lazy(() =>
 const Pau = lazy(() =>
   import('./pages/Pau').then((m) => ({ default: m.Pau })),
 );
+const VideoCompress = lazy(() =>
+  import('./pages/VideoCompress').then((m) => ({ default: m.VideoCompress })),
+);
 
 function FullPageLoader() {
   return (
@@ -29,6 +32,7 @@ export default function App() {
           <Route path="/pokebinder" element={<PokeBinder />} />
           <Route path="/dca" element={<Dca />} />
           <Route path="/pau" element={<Pau />} />
+          <Route path="/video-compress" element={<VideoCompress />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Suspense>

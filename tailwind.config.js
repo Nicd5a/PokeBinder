@@ -22,6 +22,11 @@ export default {
           dark: '#0284C7',
           light: '#E0F2FE',
         },
+        grape: {
+          DEFAULT: '#8B5CF6',
+          dark: '#7C3AED',
+          light: '#EDE9FE',
+        },
         muted: '#8A7A52',
         line: '#EFE3C4',
       },
